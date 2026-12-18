@@ -1,8 +1,8 @@
-# Eye Break
+# mE - Eye Break
 
 A 20-20-20 reminder for the Mac: every 20 minutes of screen use, look at something far away for 20 seconds.
 
-**[Download Eye Break for Mac](https://github.com/ekancepts/eye-break/releases/latest/download/Eye-Break-mac.zip)**
+**[Download mE - Eye Break for Mac](https://github.com/ekancepts/me-eye-break/releases/latest/download/mE-Eye-Break.zip)**
 
 It lives in the menu bar and starts with the Mac. When a break is due the whole screen turns see-through red. Nothing is locked or blocked: you can keep working, and the app records that the break was ignored.
 
@@ -18,17 +18,17 @@ It lives in the menu bar and starts with the Mac. When a break is due the whole 
 ## Install
 
 1. Download the zip from the link above and unzip it.
-2. Move **Eye Break** to Applications and open it. An eye icon appears in the menu bar.
-3. The first time a break lands on a playing video, macOS asks for Accessibility access. That is what lets Eye Break press Pause for you.
+2. Move **mE - Eye Break** to Applications and open it. An eye icon appears in the menu bar.
+3. The first time a break lands on a playing video, macOS asks for Accessibility access. That is what lets the app press Pause for you.
 
 Needs macOS 14 or later. The app is signed and notarized by Apple.
 
 ## Privacy
 
-Eye Break collects nothing and sends nothing to anyone. Your break history stays on your Mac. If you are signed in to iCloud, daily counts are also kept in your own iCloud storage, which only you can read.
+mE - Eye Break collects nothing and sends nothing to anyone. Your break history stays on your Mac. If you are signed in to iCloud, daily counts are also kept in your own iCloud storage, which only you can read.
 
 ## Uninstall
 
-Quit Eye Break from its menu and move it to the Bin. To stop it starting with the Mac, remove it under System Settings → General → Login Items.
+Quit mE - Eye Break from its menu and move it to the Bin. To stop it starting with the Mac, remove it under System Settings → General → Login Items.
 
 This repository holds the download only. Report problems under Issues.
